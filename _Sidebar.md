@@ -1,1 +1,1 @@
-Vue
+[Vue2父子组件和mixins生命周期执行顺序](Vue2父子组件和mixins生命周期执行顺序)
